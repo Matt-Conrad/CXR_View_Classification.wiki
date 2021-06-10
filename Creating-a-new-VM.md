@@ -11,7 +11,7 @@ Creating a template Ubuntu VM for the CI/CD process can be a little tricky due t
         * Name = SharedFolder_Guest
         * Host Path = /home/matt/SharedFolder_Host
         * Attributes: Enabled = ON , Read-only = OFF
-4. run:
+4. Run in terminal:
 ```
 sudo apt-get update
 sudo apt-get install openssh-server

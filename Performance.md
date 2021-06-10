@@ -1,5 +1,5 @@
 Using the horizontal and vertical profile method from the paper, I am able to get an accuracy of 98.4% while using 2/3 of the NLM image set as the training set with 10-fold cross-validation, which is the same reported in the paper. Additionally, I am able to get the 90% accuracy when using the body-size ratio method, however I do not use it at the core of this application as it is a much lower accuracy. For the profile method, I also get a 98.4% with the test set.
 
-<img src="miscellaneous/images/Performance.png" alt="drawing" width="750"/>
+![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/Performance.png)
 
 As one would expect, the C++ implementation is faster than the Python approach, and the Combined implementation performs on par with the C++ one. This Combined approach has the best of both worlds: the quick development of Python code and the speedy execution of C++ for performance critical areas. This exercise is a testament that using both Python and C++ in development is an impactful combination.  

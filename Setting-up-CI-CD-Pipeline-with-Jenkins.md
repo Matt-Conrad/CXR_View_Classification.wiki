@@ -40,6 +40,6 @@ sudo systemctl start jenkins
     * Kind = Username with password
     * Username = username for vmrest account
     * Password = password for vmrest account
-    * ID = vmrest-credentails-for-cxr-classify
+    * ID = vmrest-credentials-for-cxr-classify
     * Description = These credentials are for Jenkins to use in Pipeline to make requests to the vmrest API for controlling VMware VMs for the CXR project
 

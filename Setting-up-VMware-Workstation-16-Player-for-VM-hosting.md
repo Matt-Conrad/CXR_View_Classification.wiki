@@ -1,0 +1,8 @@
+This guide goes through the steps for setting up VMware Workstation 16 Player for VM hosting on Ubuntu 20.04
+
+1. Go to [this page](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and download the ```.bundle``` file
+2. Once downloaded, change the permissions and execute:
+```
+sudo chmod a+x VMware-Player-16.1.2-17966106.x86_64.bundle
+sudo ./VMware-Player-16.1.2-17966106.x86_64.bundle
+```

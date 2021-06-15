@@ -17,4 +17,7 @@ sudo apt install libaio1
 ```
 vmrest -C
 ```
-6. Run vmrest: ```vmrest```
+6. Run vmrest: 
+```
+vmrest
+```

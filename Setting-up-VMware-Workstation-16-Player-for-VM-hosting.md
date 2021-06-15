@@ -9,3 +9,11 @@ sudo ./VMware-Player-16.1.2-17966106.x86_64.bundle
 sudo apt install build-essential
 ```
 3. Open VMware Player and go through set up steps
+4. Install libaio:
+```
+sudo apt install libaio1
+```
+5. Set up vmrest, with username and password (i.e. Matt-Conrad)
+```
+vmrest -C
+```

@@ -1,4 +1,4 @@
-This guide explains how to set up the CI//CD pipeline using Jenkins on Ubuntu 20.04. 
+This guide explains how to set up the CI/CD pipeline using Jenkins on Ubuntu 20.04. 
 
 1. Following [these instructions](https://www.jenkins.io/doc/book/installing/linux/) install Jenkins:
 ```

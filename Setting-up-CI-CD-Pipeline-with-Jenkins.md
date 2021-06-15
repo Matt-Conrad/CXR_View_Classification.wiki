@@ -28,3 +28,18 @@ sudo systemctl start jenkins
 * Discard old items = Selected
     * Max # of old items to keep = 25
 5. Save
+6. Go to Dashboard > CXR Classify Local > Credentials > Folder, and add a domain named "CXR_Classify" with description as "The domain for the CXR Classification project"
+7. Go to the Add Credentials tab (in the CXR Classify Local domain and not global) and add the following credentials:
+* Credentials for Ubuntu VM
+    * Kind = Username with password
+    * Username = username for Ubuntu VM account (i.e. "matt")
+    * Password = password for Ubuntu VM account (i.e. "password")
+    * ID = vm-ubuntu-credentials
+    * Description = Credentials used for the Ubuntu VM for the CXR Classify project
+* Credentials for vmrest APIs
+    * Kind = Username with password
+    * Username = username for vmrest account
+    * Password = password for vmrest account
+    * ID = vmrest-credentails-for-cxr-classify
+    * Description = These credentials are for Jenkins to use in Pipeline to make requests to the vmrest API for controlling VMware VMs for the CXR project
+

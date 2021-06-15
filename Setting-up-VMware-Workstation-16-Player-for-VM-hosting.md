@@ -5,4 +5,7 @@ This guide goes through the steps for setting up VMware Workstation 16 Player fo
 ```
 sudo chmod a+x VMware-Player-16.1.2-17966106.x86_64.bundle
 sudo ./VMware-Player-16.1.2-17966106.x86_64.bundle
+# Install build essential as VMware requires it
+sudo apt install build-essential
 ```
+3. Open VMware Player and go through set up steps

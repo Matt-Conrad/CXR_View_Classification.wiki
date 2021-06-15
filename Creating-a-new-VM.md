@@ -9,7 +9,7 @@ Creating a template Ubuntu VM for the CI/CD process can be a little tricky due t
     * Always Enabled = ON
     * Add
         * Name = SharedFolder_Guest
-        * Host Path = /home/matt/SharedFolder_Host
+        * Host Path = /home/matt/SharedFolder_Host (Create this on the host!)
         * Attributes: Enabled = ON , Read-only = OFF
 4. Run in terminal:
 ```

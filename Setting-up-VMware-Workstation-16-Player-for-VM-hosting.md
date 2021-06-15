@@ -9,4 +9,3 @@ sudo ./VMware-Player-16.1.2-17966106.x86_64.bundle
 sudo apt install build-essential
 ```
 3. Open VMware Player and go through set up steps
-4. Create a folder that will be shared between the host and the VM (```/home/matt/SharedFolder_Host``` in my case)

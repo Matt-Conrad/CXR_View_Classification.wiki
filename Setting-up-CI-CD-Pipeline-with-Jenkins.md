@@ -46,3 +46,6 @@ sudo systemctl start jenkins
 ```
 sudo apt install jq
 ```
+9. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
+9. Maybe install vmware-tools desktop
+10. 

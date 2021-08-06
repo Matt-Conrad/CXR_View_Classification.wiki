@@ -49,5 +49,5 @@ sudo apt install jq
 sudo apt install sshpass
 ```
 9. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
-9. Maybe install vmware-tools desktop
-10. 
+10. Maybe install vmware-tools desktop
+11. Using visudo give jenkins user sudo privileges

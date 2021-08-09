@@ -29,7 +29,7 @@
 
  #### Run pre-built folder-based and file-based executables
  1. Download and unzip the *FOLDER_NAME.zip* from the Github release
- 2. Execute the *CXR_Classify* executable in *FOLDER_NAME* folder
+ 2. Execute the *main* executable in *FOLDER_NAME* folder
    - Where FOLDER_NAME is *dist_folder* if using the folder-based executable and *dist_one_file* if using the file-based executable
 
  ### C++ Implementation

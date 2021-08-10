@@ -42,7 +42,7 @@ sudo systemctl start jenkins
     * Password = password for vmrest account
     * ID = vmrest-credentials-for-cxr-classify
     * Description = These credentials are for Jenkins to use in Pipeline to make requests to the vmrest API for controlling VMware VMs for the CXR project
-8. Install jq and sshpass so installation.sh can use it: 
+8. Install qt5-default, jq, and sshpass so jenkinsfile and installation.sh can use these packages: 
 ```
 sudo apt update
 sudo apt install jq

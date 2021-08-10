@@ -48,7 +48,7 @@ sudo apt update
 sudo apt install jq
 sudo apt install sshpass
 ```
-9. Run ```cppSetup.sh build``` in the miscellaneous folder in order to set up the C++ packages on the Jenkins machine so it has the proper libraries to build it.
+9. Run ```cppSetup.sh build``` and ```combinedBuild.sh cmake``` in the miscellaneous folder in order to set up the C++ packages on the Jenkins machine so it has the proper libraries to build it.
 10. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
 11. Maybe install vmware-tools desktop
 12. Using visudo give jenkins user sudo privileges

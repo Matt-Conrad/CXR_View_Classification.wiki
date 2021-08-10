@@ -42,12 +42,13 @@ sudo systemctl start jenkins
     * Password = password for vmrest account
     * ID = vmrest-credentials-for-cxr-classify
     * Description = These credentials are for Jenkins to use in Pipeline to make requests to the vmrest API for controlling VMware VMs for the CXR project
-8. Install qt5-default, jq, and sshpass so jenkinsfile and installation.sh can use these packages: 
+8. Install jq and sshpass so installation.sh can use these packages: 
 ```
 sudo apt update
 sudo apt install jq
 sudo apt install sshpass
 ```
-9. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
-10. Maybe install vmware-tools desktop
-11. Using visudo give jenkins user sudo privileges
+9. Run ```cppSetup.sh build``` in the miscellaneous folder in order to set up the C++ packages on the Jenkins machine so it has the proper libraries to build it.
+10. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
+11. Maybe install vmware-tools desktop
+12. Using visudo give jenkins user sudo privileges

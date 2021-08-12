@@ -34,6 +34,8 @@ Here are the steps for deploying the model from the source code:
  6. Select "Create environment" and wait for the environment to have Status: OK
 ![Top config page](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/awsConfig1.png)
 ![Bottom config page](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/awsConfig2.png)
-![AWS running after configuration](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/awsRunning.png)
+
+AWS running after configuration
+![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/awsRunning.png)
  7. To test the web API directly, use the *send_script.py* script as instructed in step 3 of *Web API Usage for local machine or local VM*. You can also use the web UI by going to *http://hostname:80/upload*. 
 ![Web UI usage](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/webUi.gif)

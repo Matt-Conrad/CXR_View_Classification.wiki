@@ -11,8 +11,17 @@ Creating a template Ubuntu VM for the CI/CD process can be a little tricky due t
         * Name = SharedFolder_Guest
         * Host Path = /home/matt/SharedFolder_Host (Create this on the host and give others permissions to create and delete files!)
         * Attributes: Enabled = ON , Read-only = OFF
-4. Run in terminal:
+4. Turn on VM once more and run in the VM's terminal:
 ```
 sudo apt-get update
 sudo apt-get install openssh-server
+```
+5. If you have Secure Boot enabled, then you may get an error message about vmmon or vmnet not being found then you need to follow [these instructions](https://askubuntu.com/questions/1312288/vmware-workstation-pro-vmmon-not-found) to sign the kernel modules so they will load:
+```
+sudo openssl req -new -x509 -newkey rsa:2048 -keyout MOK.priv -outform DER -out MOK.der -nodes -days 36500 -subj "/CN=VMware/"
+sudo /usr/src/linux-headers-`uname -r`/scripts/sign-file sha256 ./MOK.priv ./MOK.der $(modinfo -n vmmon)
+sudo /usr/src/linux-headers-`uname -r`/scripts/sign-file sha256 ./MOK.priv ./MOK.der $(modinfo -n vmnet)
+sudo mokutil --import MOK.der
+# Confirm a password for this MOK enrollment request.
+# Reboot your machine and complete the enrollment from the UEFI console.
 ```

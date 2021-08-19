@@ -50,5 +50,6 @@ sudo apt install sshpass
 ```
 9. Run ```cppSetup.sh build``` and ```combinedBuild.sh cmake``` in the miscellaneous folder in order to set up the C++ packages on the Jenkins machine so it has the proper libraries to build it.
 10. Create a local shared folder (i.e. "/home/matt/SharedFolder_Host")
-11. Maybe install vmware-tools desktop
-12. Using visudo give jenkins user sudo privileges
+11. After following [these instructions](https://github.com/Matt-Conrad/CXR_View_Classification/wiki/Creating-a-new-VM) there should be a VMware folder (/home/matt/vmware) and an adjacent snapshots folder (/home/matt/vmwareSnapshots). Along with the one from the previous step (/home/matt/SharedFolder_Host), these 3 folders need to have their permissions changed. Go to Properties > Permissions > Others Access = "Create and delete files"
+12. Maybe install vmware-tools desktop
+13. Using visudo give jenkins user sudo privileges

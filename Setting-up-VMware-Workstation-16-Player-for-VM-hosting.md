@@ -9,7 +9,7 @@ sudo ./VMware-Player-16.1.2-17966106.x86_64.bundle
 sudo apt install build-essential
 ```
 3. Open VMware Player and go through set up steps
-4. Go through [these steps](https://github.com/Matt-Conrad/CXR_View_Classification/wiki/Creating-a-new-VM) to create a new VM to use
+4. Go through [these steps](https://github.com/Matt-Conrad/CXR_View_Classification/wiki/Creating-a-new-VM) to create a new VM to use and store it in a snapshots folder (see instructions). This snapshots folder will be used by the Jenkins CI/CD pipeline.
 5. Install libaio:
 ```
 sudo apt install libaio1

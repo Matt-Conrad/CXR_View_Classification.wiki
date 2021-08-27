@@ -1,7 +1,6 @@
  ### Overview
 This page shows how to run the setup scripts in the various paths. The setup scripts automate the library installation and configure everything.
-![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/setupScript.gif)
-<img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/setupScript.gif" width="800">
+<img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/setupScript.gif" width="600">
 
 After setup scripts, the user can run the app to go through the steps.
 

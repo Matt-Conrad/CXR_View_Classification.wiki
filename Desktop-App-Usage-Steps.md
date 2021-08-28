@@ -7,7 +7,9 @@ This page shows how to run the setup scripts in the various paths. The setup scr
 
 After setup scripts, the user can run the app to go through the steps.
 
-<img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/DesktopApp.gif" width="600">
+<p align="center">
+    <img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/DesktopApp.gif" width="600">
+</p>
 
  ### For all paths
  1. Clone the git repository onto your computer: 

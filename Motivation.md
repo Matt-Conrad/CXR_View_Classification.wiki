@@ -1,6 +1,6 @@
 Medical images in the form of DICOM files can have tags such as laterality (0020,0060), view position (0018,5101), and patient orientation (0020,0020) that describe the orientation of a patient. However, this tag is not always there or this tag can have incorrect values. Examples of these issues can be seen in the image set from [NLM History of Medicine](https://openi.nlm.nih.gov/faq#collection), which is the image set used in the cited paper. Thus, this automatic classifier can be used to label all of these images.
 
-<img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/Technologies.png" width="600">
+<center><img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/Technologies.png" width="600"></center>
 
 The main purpose of this project was to learn about a wide range of technologies and concepts and how to integrate them into one large project. Using this paper's algorithm as the core of the project, I utilized the following technologies and concepts to build the application and web API:
  - PostgreSQL (Python package: psycopg2, C++ library: libpqxx) to organize the metadata, features, and labels of all of the downloaded images

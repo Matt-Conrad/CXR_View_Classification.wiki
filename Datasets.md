@@ -2,4 +2,4 @@ As stated, I used the same data set that was in the paper ([NLM Image Set](https
 
 While the training app can handle processing of all 7470 images, I also provide a subset (10 images) of the dataset in the *NLMCXR_subset_dataset.tgz* to test the app and to make it quicker to go through the steps of the app. The model trained with all 7470 images using the app is also included as *full_set_classifier.joblib*. Altogether, the entire NLM image set is 117.4GB unpacked and 80.7GB packed, so the subset is preferrable. Currently the code is set up to operate with the subset. If you would like to switch to the full image set, you must go into the *config.ini* file and set ```dataset=full_set``` in the *dataset_info* section.
 
-![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/NLM_NIH_Dataset.png)
+<img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/NLM_NIH_Dataset.png" width="1000">

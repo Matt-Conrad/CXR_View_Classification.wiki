@@ -28,3 +28,5 @@ The main purpose of this project was to learn about a wide range of technologies
  - Jenkins for CI/CD
  - Shell scripting (Bash)
  - HTML, CSS, JavaScript for web UI using bootstrap, cornerstone, and AJAX technologies
+
+![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/Technologies.png)

@@ -1,5 +1,5 @@
 Creating a template Ubuntu VM for the CI/CD process can be a little tricky due to Jenkins and VMWare Workstation 16 Player.
-![](https://github.com/Matt-Conrad/CXR_View_Classification/tree/master/miscellaneous/images) 
+![](https://github.com/Matt-Conrad/CXR_View_Classification/tree/master/miscellaneous/images/VmCreation.gif) 
 
 1. Create VM
     * if you're going to build mlpack, you'll want at least 10GB RAM (4GB RAM otherwise) and 4 CPUs

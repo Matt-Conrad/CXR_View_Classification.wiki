@@ -1,4 +1,6 @@
-![](https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/DesktopApp.png)
+<p align="center">
+    <img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/DesktopApp.png">
+</p>
 
 Since there are 3 implementations of the app, there are many ways to build and run it:
 - Python implementation

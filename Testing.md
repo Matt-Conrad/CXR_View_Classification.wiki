@@ -1,7 +1,7 @@
 The suite of unit tests were created using Pytest and can be found in Python > DesktopApp > test. These tests mainly cover the backend functionality of the app such as downloading and feature calculation. To run the tests, the pip environment must be set up (see section *Using source code* on how to set that up). Once done, all you have to do is run ```pytest .``` from the test folder.
 
 <p align="center">
-    <img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/pytest.gif" width="800">
+    <img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/pytest.gif" width="700">
 </p>
 
 Workflow testing of the app and executables was done on the following environments:

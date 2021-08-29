@@ -22,3 +22,7 @@ vmrest -C
 ```
 vmrest
 ```
+
+<p align="center">
+    <img src="https://github.com/Matt-Conrad/CXR_View_Classification/blob/master/miscellaneous/images/vmrest.png" width="800">
+</p>

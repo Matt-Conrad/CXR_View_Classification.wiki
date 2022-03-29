@@ -30,3 +30,4 @@ sudo mokutil --import MOK.der
 # Confirm a password for this MOK enrollment request.
 # Reboot your machine and complete the enrollment from the UEFI console.
 ```
+NOTE: This is assuming that you are running with a compatible kernel. For some reason only kernels 5.13.0-35-generic and 5.13.0-28-generic allow this to work. Otherwise there is an error message that doesn't allow opening of VMware. More reading into why this is the case should be done in the future, but for now this is a very important point.
